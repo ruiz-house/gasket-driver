@@ -1,3 +1,10 @@
+gasket-dkms (1.0-18+ruiz1) resolute; urgency=medium
+
+  * Support kernel API changes introduced in Linux 6.12 and 6.13.
+  * Add the dh-dkms build dependency for Ubuntu 26.04 packaging.
+
+ -- John Ruiz <jruiz@johnruiz.com>  Sat, 05 Dec 2026 00:22:21 -0500
+
 gasket-dkms (1.0-18) unstable; urgency=low
 
   * Import DMA_BUF symbol namespace for kernels >= 5.16.
